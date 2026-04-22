@@ -1,0 +1,5 @@
+users.db
+secure_users.db
+.env
+__pycache__/
+*.pyc
